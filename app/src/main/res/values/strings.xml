@@ -1,0 +1,184 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Router Control</string>
+
+    <!-- Navigation -->
+    <string name="nav_dashboard">Home</string>
+    <string name="nav_devices">Devices</string>
+    <string name="nav_wifi">Wi-Fi</string>
+    <string name="nav_line">Line</string>
+    <string name="nav_settings">Settings</string>
+
+    <!-- Common -->
+    <string name="save">Save</string>
+    <string name="cancel">Cancel</string>
+    <string name="confirm">Confirm</string>
+    <string name="refresh">Refresh</string>
+    <string name="close">Close</string>
+    <string name="copy">Copy</string>
+    <string name="copied">Copied to clipboard</string>
+    <string name="enabled">Enabled</string>
+    <string name="disabled">Disabled</string>
+    <string name="online">Online</string>
+    <string name="offline">Offline</string>
+    <string name="demo_mode_badge">Demo Mode</string>
+    <string name="loading">Loading...</string>
+    <string name="retry">Retry</string>
+    <string name="unknown">Unknown</string>
+    <string name="kbps">Kbps</string>
+    <string name="mbps">Mbps</string>
+    <string name="gb">GB</string>
+    <string name="ms">ms</string>
+    <string name="db">dB</string>
+    <string name="dbm">dBm</string>
+    <string name="unlimited">Unlimited</string>
+
+    <!-- Login -->
+    <string name="login_title">Connect to Router</string>
+    <string name="login_subtitle">Supports WE, Huawei (DG8045, HG633, HG630) and ZTE (H168N, H188A, H108N)</string>
+    <string name="router_ip_label">Router IP Address</string>
+    <string name="router_model_label">Router Model</string>
+    <string name="username_label">Username</string>
+    <string name="password_label">Password</string>
+    <string name="remember_credentials">Save credentials securely</string>
+    <string name="use_https">Use HTTPS</string>
+    <string name="detect_router">Auto Detect</string>
+    <string name="login_button">Sign In</string>
+    <string name="try_demo_button">Try Demo Mode</string>
+    <string name="open_web_login">Open Router Web Page</string>
+    <string name="detected_model_prefix">Detected:</string>
+    <string name="error_empty_host">Please enter the router IP address</string>
+    <string name="error_empty_credentials">Please enter username and password</string>
+    <string name="model_auto">Auto Detect</string>
+    <string name="model_huawei_dg8045">Huawei DG8045 / WE</string>
+    <string name="model_huawei_hg633">Huawei HG633 / HG630 V2</string>
+    <string name="model_zte_h168n">ZTE H168N / H188A</string>
+    <string name="model_zte_h108n">ZTE H108N (Legacy)</string>
+    <string name="model_demo">Simulator (Demo)</string>
+
+    <!-- Dashboard -->
+    <string name="dashboard_title">Router Dashboard</string>
+    <string name="wan_ip">WAN IP</string>
+    <string name="uptime">Uptime</string>
+    <string name="firmware">Firmware</string>
+    <string name="download_sync">Download</string>
+    <string name="upload_sync">Upload</string>
+    <string name="connected_devices">Devices</string>
+    <string name="blocked_count">Blocked</string>
+    <string name="quick_actions">Quick Actions</string>
+    <string name="action_reboot">Reboot</string>
+    <string name="action_ping">Ping Test</string>
+    <string name="action_web_ui">Web Admin</string>
+    <string name="action_scan_lan">LAN Scan</string>
+    <string name="usage_overview">Data Usage</string>
+    <string name="monthly_quota">Monthly Quota</string>
+    <string name="phone_wifi_info">Phone Connection</string>
+    <string name="local_ip">Phone IP</string>
+    <string name="gateway_ip">Gateway</string>
+    <string name="signal_strength">Signal</string>
+    <string name="link_speed">Link Speed</string>
+    <string name="reboot_confirm_title">Reboot Router?</string>
+    <string name="reboot_confirm_message">Your internet connection will drop for about 1–2 minutes while the router restarts.</string>
+    <string name="reboot_sent">Reboot command sent to router</string>
+
+    <!-- Devices -->
+    <string name="devices_title">Connected Devices</string>
+    <string name="search_devices">Search name, IP, or MAC</string>
+    <string name="filter_all">All</string>
+    <string name="filter_24g">2.4 GHz</string>
+    <string name="filter_5g">5 GHz</string>
+    <string name="filter_lan">LAN</string>
+    <string name="filter_blocked">Blocked</string>
+    <string name="device_blocked_badge">Blocked</string>
+    <string name="device_limit_badge">Limited</string>
+    <string name="no_devices_found">No matching devices found</string>
+    <string name="block_device">Block Device</string>
+    <string name="unblock_device">Unblock Device</string>
+    <string name="device_nickname">Custom Name</string>
+    <string name="speed_limit_title">Bandwidth Limit (QoS)</string>
+    <string name="download_limit">Download Limit</string>
+    <string name="upload_limit">Upload Limit</string>
+    <string name="apply_limit">Apply Limit</string>
+    <string name="remove_limit">Remove Limit</string>
+    <string name="device_updated">Device settings updated</string>
+    <string name="mac_address">MAC Address</string>
+    <string name="ip_address">IP Address</string>
+    <string name="connection_type">Connection</string>
+    <string name="device_usage">Usage</string>
+    <string name="save_nickname">Save Name</string>
+
+    <!-- Wi-Fi -->
+    <string name="wifi_title">Wi-Fi Settings</string>
+    <string name="band_24g">2.4 GHz</string>
+    <string name="band_5g">5 GHz</string>
+    <string name="wifi_enabled">Enable Wi-Fi Network</string>
+    <string name="wifi_ssid">Network Name (SSID)</string>
+    <string name="wifi_password">Password</string>
+    <string name="wifi_hide_ssid">Hide Network (SSID)</string>
+    <string name="wifi_security">Security Mode</string>
+    <string name="wifi_channel">Channel</string>
+    <string name="wifi_bandwidth">Channel Width</string>
+    <string name="wifi_auto">Auto</string>
+    <string name="save_wifi">Apply Wi-Fi Settings</string>
+    <string name="wifi_saved">Wi-Fi settings saved successfully</string>
+    <string name="wifi_password_short">Password must be at least 8 characters</string>
+    <string name="share_qr">Share Wi-Fi QR Code</string>
+    <string name="password_strength">Password Strength</string>
+    <string name="strength_weak">Weak</string>
+    <string name="strength_medium">Medium</string>
+    <string name="strength_strong">Strong</string>
+
+    <!-- Line Stats & Diagnostics -->
+    <string name="line_title">Line &amp; Diagnostics</string>
+    <string name="dsl_status">DSL Line Status</string>
+    <string name="modulation">Modulation</string>
+    <string name="actual_rate">Actual Sync Rate</string>
+    <string name="max_rate">Max Attainable Rate</string>
+    <string name="snr_margin">SNR Margin</string>
+    <string name="attenuation">Line Attenuation</string>
+    <string name="output_power">Output Power</string>
+    <string name="crc_errors">CRC Errors</string>
+    <string name="fec_errors">FEC Errors</string>
+    <string name="quality_excellent">Excellent</string>
+    <string name="quality_good">Good</string>
+    <string name="quality_fair">Fair</string>
+    <string name="quality_poor">Poor</string>
+    <string name="ping_tool_title">Ping &amp; Latency Test</string>
+    <string name="ping_host_label">Target Host</string>
+    <string name="start_ping">Start Ping</string>
+    <string name="ping_running">Pinging...</string>
+    <string name="ping_avg">Avg</string>
+    <string name="ping_min">Min</string>
+    <string name="ping_max">Max</string>
+    <string name="ping_loss">Loss</string>
+    <string name="usage_tracker_title">Usage Tracker</string>
+    <string name="downloaded">Downloaded</string>
+    <string name="uploaded">Uploaded</string>
+    <string name="total_usage">Total Used</string>
+    <string name="reset_usage_counter">Reset Local Counter</string>
+    <string name="lan_scan_title">Local Network Scan</string>
+    <string name="scan_now">Scan Subnet</string>
+    <string name="scanning">Scanning...</string>
+
+    <!-- Settings -->
+    <string name="settings_title">Settings</string>
+    <string name="section_router">Router Connection</string>
+    <string name="section_app">App Preferences</string>
+    <string name="section_tools">Tools &amp; Actions</string>
+    <string name="language_label">Language</string>
+    <string name="lang_system">System</string>
+    <string name="lang_ar">العربية</string>
+    <string name="lang_en">English</string>
+    <string name="theme_label">Appearance</string>
+    <string name="theme_system">System</string>
+    <string name="theme_dark">Dark</string>
+    <string name="theme_light">Light</string>
+    <string name="quota_setting_label">Monthly Quota (GB)</string>
+    <string name="auto_refresh_label">Auto Refresh Data</string>
+    <string name="web_admin_title">Router Web Admin</string>
+    <string name="switch_to_demo">Switch to Demo Mode</string>
+    <string name="logout_button">Disconnect / Switch Router</string>
+    <string name="about_title">About Router Control</string>
+    <string name="about_subtitle">Version 1.0.0 • WE / Huawei / ZTE Manager</string>
+    <string name="web_fallback_hint">If a specific firmware blocks an API endpoint, use Web Admin directly.</string>
+</resources>

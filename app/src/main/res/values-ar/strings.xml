@@ -1,0 +1,184 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">تحكم الراوتر</string>
+
+    <!-- Navigation -->
+    <string name="nav_dashboard">الرئيسية</string>
+    <string name="nav_devices">الأجهزة</string>
+    <string name="nav_wifi">الواي فاي</string>
+    <string name="nav_line">الخط</string>
+    <string name="nav_settings">الإعدادات</string>
+
+    <!-- Common -->
+    <string name="save">حفظ</string>
+    <string name="cancel">إلغاء</string>
+    <string name="confirm">تأكيد</string>
+    <string name="refresh">تحديث</string>
+    <string name="close">إغلاق</string>
+    <string name="copy">نسخ</string>
+    <string name="copied">تم النسخ للحافظة</string>
+    <string name="enabled">مفعّل</string>
+    <string name="disabled">معطّل</string>
+    <string name="online">متصل</string>
+    <string name="offline">غير متصل</string>
+    <string name="demo_mode_badge">وضع تجريبي</string>
+    <string name="loading">جاري التحميل...</string>
+    <string name="retry">إعادة المحاولة</string>
+    <string name="unknown">غير معروف</string>
+    <string name="kbps">كيلوبت/ث</string>
+    <string name="mbps">ميجابت/ث</string>
+    <string name="gb">جيجابايت</string>
+    <string name="ms">مللي ثانية</string>
+    <string name="db">dB</string>
+    <string name="dbm">dBm</string>
+    <string name="unlimited">مفتوح</string>
+
+    <!-- Login -->
+    <string name="login_title">الاتصال بالراوتر</string>
+    <string name="login_subtitle">يدعم راوترات WE و Huawei (DG8045, HG633, HG630) و ZTE (H168N, H188A, H108N)</string>
+    <string name="router_ip_label">عنوان IP للراوتر</string>
+    <string name="router_model_label">موديل الراوتر</string>
+    <string name="username_label">اسم المستخدم</string>
+    <string name="password_label">كلمة المرور</string>
+    <string name="remember_credentials">حفظ البيانات بشكل مشفر</string>
+    <string name="use_https">استخدام HTTPS</string>
+    <string name="detect_router">كشف تلقائي</string>
+    <string name="login_button">تسجيل الدخول</string>
+    <string name="try_demo_button">تجربة الوضع التجريبي</string>
+    <string name="open_web_login">فتح صفحة الراوتر</string>
+    <string name="detected_model_prefix">تم الكشف:</string>
+    <string name="error_empty_host">برجاء إدخال عنوان IP للراوتر</string>
+    <string name="error_empty_credentials">برجاء إدخال اسم المستخدم وكلمة المرور</string>
+    <string name="model_auto">كشف تلقائي</string>
+    <string name="model_huawei_dg8045">Huawei DG8045 / WE</string>
+    <string name="model_huawei_hg633">Huawei HG633 / HG630 V2</string>
+    <string name="model_zte_h168n">ZTE H168N / H188A</string>
+    <string name="model_zte_h108n">ZTE H108N (قديم)</string>
+    <string name="model_demo">محاكي (تجريبي)</string>
+
+    <!-- Dashboard -->
+    <string name="dashboard_title">لوحة تحكم الراوتر</string>
+    <string name="wan_ip">عنوان WAN IP</string>
+    <string name="uptime">مدة التشغيل</string>
+    <string name="firmware">إصدار السوفتوير</string>
+    <string name="download_sync">التحميل</string>
+    <string name="upload_sync">الرفع</string>
+    <string name="connected_devices">الأجهزة</string>
+    <string name="blocked_count">محظور</string>
+    <string name="quick_actions">إجراءات سريعة</string>
+    <string name="action_reboot">إعادة تشغيل</string>
+    <string name="action_ping">اختبار Ping</string>
+    <string name="action_web_ui">صفحة الراوتر</string>
+    <string name="action_scan_lan">فحص الشبكة</string>
+    <string name="usage_overview">استهلاك الباقة</string>
+    <string name="monthly_quota">الباقة الشهرية</string>
+    <string name="phone_wifi_info">اتصال الهاتف الحالي</string>
+    <string name="local_ip">IP الهاتف</string>
+    <string name="gateway_ip">البوابة</string>
+    <string name="signal_strength">قوة الإشارة</string>
+    <string name="link_speed">سرعة الربط</string>
+    <string name="reboot_confirm_title">إعادة تشغيل الراوتر؟</string>
+    <string name="reboot_confirm_message">سينقطع الإنترنت لمدة دقيقة إلى دقيقتين أثناء إعادة تشغيل الراوتر.</string>
+    <string name="reboot_sent">تم إرسال أمر إعادة التشغيل للراوتر</string>
+
+    <!-- Devices -->
+    <string name="devices_title">الأجهزة المتصلة</string>
+    <string name="search_devices">ابحث بالاسم أو IP أو MAC</string>
+    <string name="filter_all">الكل</string>
+    <string name="filter_24g">2.4GHz</string>
+    <string name="filter_5g">5GHz</string>
+    <string name="filter_lan">سلكي</string>
+    <string name="filter_blocked">محظور</string>
+    <string name="device_blocked_badge">محظور</string>
+    <string name="device_limit_badge">محدد</string>
+    <string name="no_devices_found">لا توجد أجهزة مطابقة للبحث</string>
+    <string name="block_device">حظر الجهاز</string>
+    <string name="unblock_device">فك الحظر</string>
+    <string name="device_nickname">اسم مخصص للجهاز</string>
+    <string name="speed_limit_title">تحديد السرعة (QoS)</string>
+    <string name="download_limit">حد سرعة التحميل</string>
+    <string name="upload_limit">حد سرعة الرفع</string>
+    <string name="apply_limit">تطبيق الحد</string>
+    <string name="remove_limit">إزالة الحد</string>
+    <string name="device_updated">تم تحديث إعدادات الجهاز</string>
+    <string name="mac_address">عنوان MAC</string>
+    <string name="ip_address">عنوان IP</string>
+    <string name="connection_type">نوع الاتصال</string>
+    <string name="device_usage">الاستهلاك</string>
+    <string name="save_nickname">حفظ الاسم</string>
+
+    <!-- Wi-Fi -->
+    <string name="wifi_title">إعدادات الواي فاي</string>
+    <string name="band_24g">2.4 GHz</string>
+    <string name="band_5g">5 GHz</string>
+    <string name="wifi_enabled">تفعيل شبكة الواي فاي</string>
+    <string name="wifi_ssid">اسم الشبكة (SSID)</string>
+    <string name="wifi_password">كلمة المرور</string>
+    <string name="wifi_hide_ssid">إخفاء الشبكة</string>
+    <string name="wifi_security">نوع الحماية</string>
+    <string name="wifi_channel">القناة (Channel)</string>
+    <string name="wifi_bandwidth">عرض النطاق</string>
+    <string name="wifi_auto">تلقائي</string>
+    <string name="save_wifi">تطبيق إعدادات الواي فاي</string>
+    <string name="wifi_saved">تم حفظ إعدادات الواي فاي بنجاح</string>
+    <string name="wifi_password_short">كلمة المرور يجب أن تكون 8 أحرف على الأقل</string>
+    <string name="share_qr">مشاركة الشبكة بكود QR</string>
+    <string name="password_strength">قوة كلمة المرور</string>
+    <string name="strength_weak">ضعيفة</string>
+    <string name="strength_medium">متوسطة</string>
+    <string name="strength_strong">قوية</string>
+
+    <!-- Line Stats & Diagnostics -->
+    <string name="line_title">بيانات الخط والفحص</string>
+    <string name="dsl_status">حالة خط الإنترنت (DSL)</string>
+    <string name="modulation">نوع الخط (Modulation)</string>
+    <string name="actual_rate">السرعة الحالية</string>
+    <string name="max_rate">أقصى سرعة يتحملها الخط</string>
+    <string name="snr_margin">نقاء الإشارة (SNR Margin)</string>
+    <string name="attenuation">فقد الإشارة (Attenuation)</string>
+    <string name="output_power">طاقة الإشارة</string>
+    <string name="crc_errors">أخطاء CRC</string>
+    <string name="fec_errors">أخطاء FEC</string>
+    <string name="quality_excellent">ممتاز</string>
+    <string name="quality_good">جيد</string>
+    <string name="quality_fair">متوسط</string>
+    <string name="quality_poor">ضعيف</string>
+    <string name="ping_tool_title">اختبار البنق وزمن الاستجابة</string>
+    <string name="ping_host_label">العنوان المستهدف</string>
+    <string name="start_ping">ابدأ الاختبار</string>
+    <string name="ping_running">جاري الفحص...</string>
+    <string name="ping_avg">المتوسط</string>
+    <string name="ping_min">الأدنى</string>
+    <string name="ping_max">الأعلى</string>
+    <string name="ping_loss">الفقد</string>
+    <string name="usage_tracker_title">متابعة الاستهلاك</string>
+    <string name="downloaded">التحميل</string>
+    <string name="uploaded">الرفع</string>
+    <string name="total_usage">الإجمالي</string>
+    <string name="reset_usage_counter">تصفير العداد المحلي</string>
+    <string name="lan_scan_title">فحص أجهزة الشبكة المحلية</string>
+    <string name="scan_now">ابدأ الفحص</string>
+    <string name="scanning">جاري الفحص...</string>
+
+    <!-- Settings -->
+    <string name="settings_title">الإعدادات</string>
+    <string name="section_router">الاتصال بالراوتر</string>
+    <string name="section_app">تفضيلات التطبيق</string>
+    <string name="section_tools">أدوات وإجراءات</string>
+    <string name="language_label">اللغة</string>
+    <string name="lang_system">تلقائي</string>
+    <string name="lang_ar">العربية</string>
+    <string name="lang_en">English</string>
+    <string name="theme_label">المظهر</string>
+    <string name="theme_system">النظام</string>
+    <string name="theme_dark">داكن</string>
+    <string name="theme_light">فاتح</string>
+    <string name="quota_setting_label">الباقة الشهرية (جيجابايت)</string>
+    <string name="auto_refresh_label">تحديث البيانات تلقائياً</string>
+    <string name="web_admin_title">صفحة إعدادات الراوتر</string>
+    <string name="switch_to_demo">التحويل للوضع التجريبي</string>
+    <string name="logout_button">قطع الاتصال / تغيير الراوتر</string>
+    <string name="about_title">عن تطبيق تحكم الراوتر</string>
+    <string name="about_subtitle">إصدار 1.0.0 • إدارة راوترات WE و Huawei و ZTE</string>
+    <string name="web_fallback_hint">لو إصدار سوفتوير الراوتر يمنع ميزة معينة، تقدر تفتح صفحة الإعدادات مباشرة من هنا.</string>
+</resources>
